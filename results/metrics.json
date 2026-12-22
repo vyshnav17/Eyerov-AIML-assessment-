@@ -1,0 +1,87 @@
+{
+  "best_epoch": 12,
+  "best_val_bce": 0.49477720260620117,
+  "train": {
+    "n": 160,
+    "accuracy": 0.8375,
+    "matrix": [
+      [
+        65,
+        15
+      ],
+      [
+        11,
+        69
+      ]
+    ],
+    "standing": {
+      "precision": 0.8552631578947368,
+      "recall": 0.8125,
+      "f1": 0.8333333333333334,
+      "support": 80
+    },
+    "walking": {
+      "precision": 0.8214285714285714,
+      "recall": 0.8625,
+      "f1": 0.8414634146341463,
+      "support": 80
+    },
+    "macro_f1": 0.8373983739837398
+  },
+  "val": {
+    "n": 40,
+    "accuracy": 0.8,
+    "matrix": [
+      [
+        16,
+        4
+      ],
+      [
+        4,
+        16
+      ]
+    ],
+    "standing": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8,
+      "support": 20
+    },
+    "walking": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8,
+      "support": 20
+    },
+    "macro_f1": 0.8
+  },
+  "baseline_threshold": 0.690483570098877,
+  "baseline_val": {
+    "n": 40,
+    "accuracy": 0.575,
+    "matrix": [
+      [
+        19,
+        1
+      ],
+      [
+        16,
+        4
+      ]
+    ],
+    "standing": {
+      "precision": 0.5428571428571428,
+      "recall": 0.95,
+      "f1": 0.6909090909090909,
+      "support": 20
+    },
+    "walking": {
+      "precision": 0.8,
+      "recall": 0.2,
+      "f1": 0.32,
+      "support": 20
+    },
+    "macro_f1": 0.5054545454545455
+  },
+  "trainable": 545
+}
