@@ -1,0 +1,15 @@
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+runs/
+new_sample/
+cropped.zip
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
